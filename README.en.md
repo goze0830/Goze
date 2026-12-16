@@ -3,7 +3,8 @@
     <source media="(prefers-color-scheme: dark)" srcset="images/goze-dark.png">
     <img src="images/goze.png" alt="Goze" width="186">
   </picture>
-  <h3>Claude Code made easy. No VPS required.</h3>
+  <h1 align="center">Make Claude more affordable.</h1>
+  <p align="center">Use your existing proxy. No extra VPS needed.</p>
   <p><a href="#download-status"><strong>Download for Windows</strong></a></p>
   <p>The Windows x64 beta is in testing. Downloads are not available yet.</p>
 </div>

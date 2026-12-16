@@ -3,7 +3,8 @@
     <source media="(prefers-color-scheme: dark)" srcset="images/goze-dark.png">
     <img src="images/goze.png" alt="Goze" width="186">
   </picture>
-  <h3>无需 VPS，也能轻松使用 Claude Code</h3>
+  <h1 align="center">让 Claude 的使用成本更亲民</h1>
+  <p align="center">已有代理，无需额外租用 VPS。</p>
   <p><a href="#下载状态"><img src="images/windows.png" width="194" alt="下载 Windows 版"></a></p>
   <p>Windows x64 体验版正在测试，暂未开放下载。</p>
 </div>
